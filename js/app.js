@@ -149,3 +149,8 @@ searchButton.addEventListener("click", filterOffers);
 
 // Display All offers , so they are all visibles even before (and only without) applying a filter
 offers.forEach(add);
+
+// Scroll to the top when the page loads or refreshes
+window.addEventListener("load", function () {
+  window.scrollTo(0, 0);
+});
