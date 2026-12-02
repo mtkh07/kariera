@@ -590,3 +590,371 @@ main.container {
 }
 
 /* -----------------------------This is where yahia should add his CSS -----------------------------------------------*/
+
+
+/* =========================================
+   8. FAVORITES PAGE - PERSON B
+========================================= */
+
+.favorites-page,
+.apply-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 120px 30px 60px;
+}
+
+.page-heading {
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    margin-bottom: 12px;
+}
+
+.page-heading p {
+    max-width: 650px;
+}
+
+
+/* Favorites cards container */
+
+.favorites-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+
+/* Individual favorite card */
+
+.favorite-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    padding: 25px;
+
+    background-color: var(--surface-color);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 16px;
+
+    box-shadow: 0 4px 15px rgba(55, 48, 143, 0.07);
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.favorite-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(55, 48, 143, 0.14);
+}
+
+.favorite-card h2 {
+    color: var(--primary-color);
+    font-size: 21px;
+}
+
+.favorite-card p {
+    font-size: 14px;
+    color: var(--secondary-text);
+}
+
+.favorite-description {
+    line-height: 1.7;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+
+/* Remove favorite button */
+
+.remove-favorite-btn {
+    padding: 11px 15px;
+
+    border: 1px solid #ef4444;
+
+    border-radius: 9px;
+
+    background-color: white;
+
+    color: #ef4444;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.remove-favorite-btn:hover {
+    background-color: #ef4444;
+    color: white;
+}
+
+
+/* Empty favorites message */
+
+.empty-favorites {
+    grid-column: 1 / -1;
+
+    padding: 55px 20px;
+
+    text-align: center;
+
+    background-color: var(--surface-color);
+
+    border: 1px dashed var(--soft-lavender);
+
+    border-radius: 16px;
+}
+
+.empty-favorites h2 {
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.empty-favorites p {
+    margin-bottom: 20px;
+}
+
+.browse-button {
+    display: inline-block;
+
+    padding: 12px 24px;
+
+    background-color: var(--primary-color);
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 9px;
+
+    font-weight: 600;
+}
+
+.browse-button:hover {
+    background-color: var(--primary-hover);
+}
+
+
+/* =========================================
+   9. APPLICATION FORM - PERSON B
+========================================= */
+
+.selected-offer {
+    padding: 18px 20px;
+
+    margin-bottom: 25px;
+
+    background-color: var(--light-indigo);
+
+    border-left: 4px solid var(--primary-color);
+
+    border-radius: 9px;
+
+    color: var(--primary-color);
+
+    font-weight: 600;
+}
+
+
+.application-form {
+    max-width: 750px;
+
+    margin: 0 auto;
+
+    padding: 35px;
+
+    background-color: var(--surface-color);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 16px;
+
+    box-shadow: 0 4px 18px rgba(55, 48, 143, 0.08);
+}
+
+
+.form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-bottom: 22px;
+}
+
+
+.form-group label {
+    font-weight: 600;
+
+    font-size: 14px;
+
+    color: var(--text-color);
+}
+
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 9px;
+
+    background-color: white;
+
+    color: var(--text-color);
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-color);
+
+    box-shadow: 0 0 0 3px rgba(55, 48, 143, 0.12);
+}
+
+
+.form-group textarea {
+    resize: vertical;
+
+    min-height: 120px;
+}
+
+
+.form-group small {
+    font-size: 12px;
+
+    color: var(--secondary-text);
+}
+
+
+/* Submit button */
+
+.submit-application-btn {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: var(--primary-color);
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+
+.submit-application-btn:hover {
+    background-color: var(--primary-hover);
+
+    transform: translateY(-2px);
+}
+
+
+/* Form messages */
+
+.form-message {
+    margin-bottom: 18px;
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+}
+
+
+.form-message:empty {
+    display: none;
+}
+
+
+.form-message.error {
+    background-color: #fef2f2;
+
+    color: #b91c1c;
+
+    border: 1px solid #fecaca;
+}
+
+
+.form-message.success {
+    background-color: #ecfdf5;
+
+    color: #047857;
+
+    border: 1px solid #a7f3d0;
+}
+
+
+/* =========================================
+   11. RESPONSIVE DESIGN - PERSON B
+========================================= */
+
+@media (max-width: 900px) {
+
+    .favorites-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    main.container.favorites-page,
+    main.container.apply-page {
+        width: 100%;
+
+        max-width: 100%;
+
+        padding: 85px 16px 40px;
+    }
+
+    .favorites-list {
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+    }
+
+    .favorite-card {
+        padding: 20px;
+    }
+
+    .application-form {
+        padding: 22px 17px;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+}

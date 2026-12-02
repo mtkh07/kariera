@@ -5,7 +5,8 @@
 // 1. Get the HTML elements
 const offersContainer = document.getElementById("offers-container");
 const domainFilter = document.getElementById("domain-filter");
-const locationFilter = document.getElementById("location-filter");
+const locationFilter = 
+document.getElementById("location-filter");
 const contractFilter = document.getElementById("contract-filter");
 const searchButton = document.getElementById("search-button");
 
@@ -149,3 +150,11 @@ searchButton.addEventListener("click", filterOffers);
 
 // Display All offers , so they are all visibles even before (and only without) applying a filter
 offers.forEach(add);
+
+
+updateFavoriteButton(favoriteButton, offer.id);
+
+favoriteButton.addEventListener("click", function () {
+    toggleFavorite(offer.id);
+    updateFavoriteButton(favoriteButton, offer.id);
+});
