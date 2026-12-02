@@ -52,7 +52,12 @@ function add(offer) {
   offerTitle.classList.add("offer-title");
   offerTitle.textContent = offer.title;
 
+  // Contract type
+  const offerType = document.createElement("p");
+  offerType.classList.add("offer-badge");
+  offerType.textContent = offer.contractType;
   // Company name
+
   const offerCompany = document.createElement("p");
   offerCompany.classList.add("offer-company");
   offerCompany.textContent = offer.company;
@@ -60,12 +65,7 @@ function add(offer) {
   // Domain and city
   const offerDomainCity = document.createElement("p");
   offerDomainCity.classList.add("offer-location");
-  offerDomainCity.textContent = offer.domain + " / " + offer.city;
-
-  // Contract type
-  const offerType = document.createElement("p");
-  offerType.classList.add("offer-badge");
-  offerType.textContent = offer.contractType;
+  offerDomainCity.textContent = offer.domain + " 📍 " + offer.city;
 
   // Description
   const offerDescription = document.createElement("p");
@@ -75,16 +75,47 @@ function add(offer) {
   // Publication date
   const offerDate = document.createElement("p");
   offerDate.classList.add("offer-date");
-  offerDate.textContent = offer.date;
+  offerDate.textContent = "📅" + offer.date;
+
+  // Favorite button
+  const favoriteButton = document.createElement("button");
+  favoriteButton.classList.add("favorite-button");
+  favoriteButton.textContent = "♡";
+  favoriteButton.addEventListener("click", function () {
+    favoriteButton.classList.toggle("active");
+    if (favoriteButton.classList.contains("active")) {
+      favoriteButton.textContent = "♥";
+    } else {
+      favoriteButton.textContent = "♡";
+    }
+  });
+
+  // Apply button
+  const applyButton = document.createElement("a");
+  applyButton.classList.add("apply-button");
+  applyButton.textContent = "Apply Now";
+  applyButton.href = "apply.html?id=" + offer.id;
+
+  const titleContainer = document.createElement("div");
+  titleContainer.classList.add("offer-title-container");
+
+  titleContainer.appendChild(offerTitle);
+  titleContainer.appendChild(favoriteButton);
+
+  const bottomContainer = document.createElement("div");
+  bottomContainer.classList.add("offer-bottom");
+
+  bottomContainer.appendChild(offerDate);
+  bottomContainer.appendChild(applyButton);
 
   // Add elements to the card
   offerCard.appendChild(offerImage);
-  offerCard.appendChild(offerTitle);
+  offerCard.appendChild(titleContainer);
   offerCard.appendChild(offerCompany);
   offerCard.appendChild(offerDomainCity);
   offerCard.appendChild(offerType);
   offerCard.appendChild(offerDescription);
-  offerCard.appendChild(offerDate);
+  offerCard.appendChild(bottomContainer);
 
   // Add the completed card to the offers list
   offersList.appendChild(offerCard);
@@ -116,5 +147,5 @@ function filterOffers() {
 
 searchButton.addEventListener("click", filterOffers);
 
-// Display All offers , so they are all visibles even before applying a filter
+// Display All offers , so they are all visibles even before (and only without) applying a filter
 offers.forEach(add);

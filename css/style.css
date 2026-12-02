@@ -293,30 +293,199 @@ main.container {
 .offers-list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
+  gap: 28px;
   margin-top: 30px;
   padding: 0 30px;
+  align-items: stretch;
 }
 
 .offer-card {
   background-color: var(--surface-color);
   border: 1px solid var(--border-color);
-  border-radius: 16px;
-  padding: 25px;
-  box-shadow: 0 4px 14px rgba(55, 48, 143, 0.06);
+  border-radius: 18px;
+  overflow: hidden; /*Keeps the image inside the rounded card corners.*/
+  box-shadow: 0 4px 15px rgba(55, 48, 143, 0.07);
+
+  display: flex;
+  flex-direction: column;
+
   transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease;
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .offer-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(55, 48, 143, 0.12);
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(55, 48, 143, 0.25);
 }
 
-/* ===================================
-   Responsive Design
-=================================== */
+/* Domain image at the top of the card */
+.offer-image {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+}
+.offer-card {
+  overflow: hidden;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+/* Offer title */
+.offer-title {
+  text-align: center;
+  padding: 0;
+  margin: 0px;
+  flex: 1;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--primary-color);
+  line-height: 1.3;
+}
+
+/* Company name */
+.offer-company {
+  text-align: center;
+  padding: 0 20px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 6px;
+}
+
+/* Domain and location */
+.offer-location {
+  text-align: center;
+  padding: 0 20px;
+  font-size: 13px;
+  color: var(--secondary-text);
+  margin-bottom: 14px;
+}
+
+/* Contract type badge */
+.offer-badge {
+  display: inline-block;
+  width: fit-content;
+  padding: 5px 12px;
+  border-radius: 50px;
+  background-color: var(--light-indigo);
+  color: var(--primary-color);
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0 auto;
+}
+
+/* Offer description */
+.offer-description {
+  margin: 5px 20px 18px;
+  padding: 14px 16px;
+  background-color: var(--light-indigo);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 8px;
+
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text-color);
+  font-style: italic;
+}
+
+/* Publication date */
+/* Publication date */
+.offer-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  margin: auto 20px 18px;
+  padding: 7px 12px;
+  background-color: #f5f4f8;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 1000;
+  color: var(--secondary-text);
+}
+
+/* Favorite Heart Button */
+.offer-title-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 20px 0;
+}
+
+.favorite-button {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font-size: 26px;
+  line-height: 1;
+  color: var(--secondary-text);
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.favorite-button:hover {
+  color: #ef4444;
+  transform: scale(1.2);
+}
+
+/* When the offer is in favorites */
+.favorite-button.active {
+  color: #ef4444;
+  border-color: #fecaca;
+}
+
+/* Bottom section: Date and Apply button */
+.offer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px 20px;
+  margin-top: auto;
+  flex-wrap: wrap;
+}
+
+/* Publication date inside bottom section */
+.offer-date {
+  margin: 0;
+  padding: 7px 10px;
+  background-color: #f5f4f8;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--secondary-text);
+}
+
+/* Apply button */
+.apply-button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: var(--primary-color);
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid var(--primary-color);
+  border-radius: 10px;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.apply-button:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-2px);
+}
 
 @media (max-width: 600px) {
   /* Compact Navigation */
@@ -420,10 +589,4 @@ main.container {
   }
 }
 
-.offer-image {
-  width: 100%;
-  height: 160px;
-  object-fit: cover;
-  display: block;
-}
 /* -----------------------------This is where yahia should add his CSS -----------------------------------------------*/
