@@ -81,13 +81,13 @@ function add(offer) {
   const favoriteButton = document.createElement("button");
   favoriteButton.classList.add("favorite-button");
   favoriteButton.textContent = "♡";
+  // Show whether this offer is already a favorite
+  updateFavoriteButton(favoriteButton, offer.id);
+
+  // Save or remove the offer when the heart is clicked
   favoriteButton.addEventListener("click", function () {
-    favoriteButton.classList.toggle("active");
-    if (favoriteButton.classList.contains("active")) {
-      favoriteButton.textContent = "♥";
-    } else {
-      favoriteButton.textContent = "♡";
-    }
+    toggleFavorite(offer.id);
+    updateFavoriteButton(favoriteButton, offer.id);
   });
 
   // Apply button
@@ -153,11 +153,4 @@ offers.forEach(add);
 // Scroll to the top when the page loads or refreshes
 window.addEventListener("load", function () {
   window.scrollTo(0, 0);
-});
-
-updateFavoriteButton(favoriteButton, offer.id);
-
-favoriteButton.addEventListener("click", function () {
-  toggleFavorite(offer.id);
-  updateFavoriteButton(favoriteButton, offer.id);
 });
