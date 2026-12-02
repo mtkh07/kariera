@@ -15,23 +15,70 @@ const offersList = document.createElement("div");
 offersList.classList.add("offers-list");
 offersContainer.appendChild(offersList);
 
+function getDomainImage(domain) {
+  if (domain === "IT & Development") {
+    return "Images/IT.jpg";
+  } else if (domain === "Marketing & Communication") {
+    return "Images/marketing.jpg";
+  } else if (domain === "Finance & Accounting") {
+    return "Images/finance.jpg";
+  } else if (domain === "Design & Creative") {
+    return "Images/Design.jpg";
+  } else if (domain === "Engineering & Industry") {
+    return "Images/engineering.jpg";
+  } else if (domain === "Healthcare") {
+    return "Images/healthcare.jpg";
+  } else if (domain === "Sales & Commerce") {
+    return "Images/sales.jpg";
+  } else if (domain === "Human Resources") {
+    return "Images/RH.jpg";
+  }
+
+  return "Images/IT.jpg";
+}
+
 function add(offer) {
   const offerCard = document.createElement("div");
   offerCard.classList.add("offer-card");
-  var offerTitle = document.createElement("h3");
+
+  // Offer image
+  const offerImage = document.createElement("img");
+  offerImage.src = getDomainImage(offer.domain);
+  offerImage.alt = offer.domain;
+  offerImage.classList.add("offer-image");
+
+  // Offer title
+  const offerTitle = document.createElement("h3");
+  offerTitle.classList.add("offer-title");
   offerTitle.textContent = offer.title;
-  var offerCompany = document.createElement("p");
+
+  // Company name
+  const offerCompany = document.createElement("p");
+  offerCompany.classList.add("offer-company");
   offerCompany.textContent = offer.company;
-  var offerDomainCity = document.createElement("p");
-  offerDomainCity.textContent = offer.domain + "/" + offer.city;
-  var offerType = document.createElement("p");
+
+  // Domain and city
+  const offerDomainCity = document.createElement("p");
+  offerDomainCity.classList.add("offer-location");
+  offerDomainCity.textContent = offer.domain + " / " + offer.city;
+
+  // Contract type
+  const offerType = document.createElement("p");
+  offerType.classList.add("offer-badge");
   offerType.textContent = offer.contractType;
-  var offerDescription = document.createElement("p");
+
+  // Description
+  const offerDescription = document.createElement("p");
+  offerDescription.classList.add("offer-description");
   offerDescription.textContent = offer.description;
-  var offerDate = document.createElement("p");
+
+  // Publication date
+  const offerDate = document.createElement("p");
+  offerDate.classList.add("offer-date");
   offerDate.textContent = offer.date;
 
   // Add elements to the card
+  offerCard.appendChild(offerImage);
   offerCard.appendChild(offerTitle);
   offerCard.appendChild(offerCompany);
   offerCard.appendChild(offerDomainCity);
@@ -42,5 +89,6 @@ function add(offer) {
   // Add the completed card to the offers list
   offersList.appendChild(offerCard);
 }
+
 // Display all offers
 offers.forEach(add);
