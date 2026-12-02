@@ -313,4 +313,110 @@ main.container {
   transform: translateY(-4px);
   box-shadow: 0 8px 20px rgba(55, 48, 143, 0.12);
 }
+
+/* ===================================
+   Responsive Design
+=================================== */
+
+@media (max-width: 600px) {
+  /* Compact Navigation */
+  .navbar {
+    padding: 8px 12px;
+    min-height: 55px;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .logo img {
+    height: 30px;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+    padding-bottom: 4px;
+  }
+
+  .apply-nav-link {
+    padding: 7px 10px;
+  }
+
+  /* Main Content */
+  main.container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 55px 0 0;
+  }
+
+  /* Hero Section */
+  .hero {
+    width: 100%;
+    min-height: calc(100svh - 55px);
+    padding: 35px 20px;
+    justify-content: center;
+    background-position: 70% center;
+  }
+
+  .hero h1 {
+    max-width: 280px;
+    font-size: 29px;
+    margin-bottom: 15px;
+  }
+
+  .hero p {
+    max-width: 280px;
+    font-size: 15px;
+    color: #25243a;
+  }
+
+  .explore-button {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+
+  /* Search Section */
+  .search-section {
+    width: auto;
+    margin: 25px 15px;
+    padding: 22px 18px;
+  }
+
+  .search-filters {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .filter-group select {
+    width: 100%;
+  }
+
+  #search-button {
+    width: 100%;
+  }
+
+  /* Offer Cards */
+  .offers-list {
+    grid-template-columns: 1fr;
+    padding: 0 15px;
+    gap: 20px;
+  }
+
+  .offer-card {
+    width: 100%;
+  }
+  .hero h1,
+  .hero p {
+    background-color: rgba(243, 241, 250, 0.5);
+    padding: 8px 12px;
+    border-radius: 8px;
+    width: fit-content;
+  }
+}
 /* -----------------------------This is where yahia should add his CSS -----------------------------------------------*/
