@@ -8,37 +8,67 @@
 
     <title>My Favorites - Kariera</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+        rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
     <!-- Navigation -->
-    <nav>
-        <a href="index.html">Kariera</a>
+    <header>
+        <nav class="navbar">
 
-        <div>
-            <a href="index.html">Home</a>
-            <a href="favorites.html">Favorites</a>
-        </div>
-    </nav>
+            <a href="index.html" class="logo">
+                <img src="Images/logo-full.png" alt="Kariera logo">
+            </a>
 
-    <!-- Main content -->
-    <main class="container">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="favorites.html">Favorites</a></li>
+                <li>
+                    <a href="apply.html" class="apply-nav-link">Apply</a>
+                </li>
+            </ul>
 
-        <h1>My Favorites</h1>
+        </nav>
+    </header>
 
-        <p>
-            Here you can find all the job offers
-            you have saved.
-        </p>
 
-        <!-- JavaScript will display favorite offers here -->
-        <div id="favorites-container"></div>
+    <!-- Favorites Page -->
+    <main class="container favorites-page">
+
+        <section class="page-heading">
+
+            <h1>My Favorites ♥</h1>
+
+            <p>
+                Find all your saved job and internship opportunities
+                in one place.
+            </p>
+
+        </section>
+
+
+        <!-- Favorite offers will be added here by JavaScript -->
+        <section id="favorites-container" class="favorites-list">
+
+        </section>
 
     </main>
 
-    <!-- JavaScript files -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Kariera. All rights reserved.</p>
+    </footer>
+
+
+    <!-- JavaScript -->
     <script src="js/data.js"></script>
     <script src="js/favorites.js"></script>
 

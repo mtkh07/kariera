@@ -154,3 +154,10 @@ offers.forEach(add);
 window.addEventListener("load", function () {
   window.scrollTo(0, 0);
 });
+
+updateFavoriteButton(favoriteButton, offer.id);
+
+favoriteButton.addEventListener("click", function () {
+  toggleFavorite(offer.id);
+  updateFavoriteButton(favoriteButton, offer.id);
+});

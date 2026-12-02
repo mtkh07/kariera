@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apply Now - Kariera</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="Images/logo-full.png" alt="Kariera logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="favorites.html">Favorites</a></li>
+                <li>
+                    <a href="apply.html" class="apply-nav-link">Apply</a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Application Form -->
+    <main class="container apply-page">
+
+        <section class="page-heading">
+
+            <h1>Apply for an Opportunity</h1>
+
+            <p>
+                Complete the form below to submit your application.
+            </p>
+
+        </section>
+
+
+        <!-- Selected Offer -->
+        <div id="selected-offer" class="selected-offer">
+
+            You are submitting a general application.
+
+        </div>
+
+
+        <!-- Form -->
+        <form id="application-form" class="application-form" novalidate>
+
+            <input type="hidden" id="offer-id" name="offerId">
+
+
+            <!-- Full Name -->
+            <div class="form-group">
+
+                <label for="candidate-name">Full Name</label>
+
+                <input
+                    type="text"
+                    id="candidate-name"
+                    name="name"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Email -->
+            <div class="form-group">
+
+                <label for="candidate-email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="candidate-email"
+                    name="email"
+                    placeholder="example@email.com"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Phone -->
+            <div class="form-group">
+
+                <label for="candidate-phone">Phone Number</label>
+
+                <input
+                    type="tel"
+                    id="candidate-phone"
+                    name="phone"
+                    placeholder="+212 6XXXXXXXX"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Cover Message -->
+            <div class="form-group">
+
+                <label for="candidate-message">Cover Message</label>
+
+                <textarea
+                    id="candidate-message"
+                    name="message"
+                    rows="5"
+                    placeholder="Introduce yourself and explain why you are interested..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <!-- CV -->
+            <div class="form-group">
+
+                <label for="candidate-cv">Upload Your CV</label>
+
+                <input
+                    type="file"
+                    id="candidate-cv"
+                    name="cv"
+                    accept=".pdf,.doc,.docx"
+                    required
+                >
+
+                <small>Accepted formats: PDF, DOC and DOCX.</small>
+
+            </div>
+
+
+            <!-- Message for errors or success -->
+            <div id="form-message" class="form-message" role="status" aria-live="polite"></div>
+
+
+            <!-- Submit -->
+            <button type="submit" class="submit-application-btn">
+
+                Submit Application
+
+            </button>
+
+        </form>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>&copy; 2026 Kariera. All rights reserved.</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/data.js"></script>
+    <script src="js/apply.js"></script>
+
+</body>
+</html>
