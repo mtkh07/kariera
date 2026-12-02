@@ -90,5 +90,31 @@ function add(offer) {
   offersList.appendChild(offerCard);
 }
 
-// Display all offers
+// la fonction qui fait le filtre
+function filterOffers() {
+  const selectedDomain = domainFilter.value;
+  const selectedCity = locationFilter.value;
+  const selectedContract = contractFilter.value;
+  // The .filter() function loops through all offers and creates a new array with only the matching ones,
+  // knowing that the matching ones are the ones that return true for the condition.
+  const filteredOffers = offers.filter(function (offer) {
+    return (
+      (selectedDomain === "" || offer.domain === selectedDomain) &&
+      (selectedCity === "" || offer.city === selectedCity) &&
+      (selectedContract === "" || offer.contractType === selectedContract)
+    );
+  });
+
+  offersList.innerHTML = ""; //vidage du tableau
+
+  if (filteredOffers.length === 0) {
+    offersList.textContent = "No offers found. Try changing your filters.";
+  } else {
+    filteredOffers.forEach(add);
+  }
+}
+
+searchButton.addEventListener("click", filterOffers);
+
+// Display All offers , so they are all visibles even before applying a filter
 offers.forEach(add);
