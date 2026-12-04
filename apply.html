@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -32,6 +31,11 @@
                 <li><a href="favorites.html">Favorites</a></li>
                 <li>
                     <a href="apply.html" class="apply-nav-link">Apply</a>
+                </li>
+                <li>
+                    <button type="button" id="theme-toggle" class="theme-toggle">
+                        🌙 Dark mode
+                    </button>
                 </li>
             </ul>
 
@@ -72,13 +76,7 @@
 
                 <label for="candidate-name">Full Name</label>
 
-                <input
-                    type="text"
-                    id="candidate-name"
-                    name="name"
-                    placeholder="Enter your full name"
-                    required
-                >
+                <input type="text" id="candidate-name" name="name" placeholder="Enter your full name" required>
 
             </div>
 
@@ -88,13 +86,7 @@
 
                 <label for="candidate-email">Email Address</label>
 
-                <input
-                    type="email"
-                    id="candidate-email"
-                    name="email"
-                    placeholder="example@email.com"
-                    required
-                >
+                <input type="email" id="candidate-email" name="email" placeholder="example@email.com" required>
 
             </div>
 
@@ -104,13 +96,7 @@
 
                 <label for="candidate-phone">Phone Number</label>
 
-                <input
-                    type="tel"
-                    id="candidate-phone"
-                    name="phone"
-                    placeholder="+212 6XXXXXXXX"
-                    required
-                >
+                <input type="tel" id="candidate-phone" name="phone" placeholder="+212 6XXXXXXXX" required>
 
             </div>
 
@@ -120,13 +106,8 @@
 
                 <label for="candidate-message">Cover Message</label>
 
-                <textarea
-                    id="candidate-message"
-                    name="message"
-                    rows="5"
-                    placeholder="Introduce yourself and explain why you are interested..."
-                    required
-                ></textarea>
+                <textarea id="candidate-message" name="message" rows="5"
+                    placeholder="Introduce yourself and explain why you are interested..." required></textarea>
 
             </div>
 
@@ -136,13 +117,7 @@
 
                 <label for="candidate-cv">Upload Your CV</label>
 
-                <input
-                    type="file"
-                    id="candidate-cv"
-                    name="cv"
-                    accept=".pdf,.doc,.docx"
-                    required
-                >
+                <input type="file" id="candidate-cv" name="cv" accept=".pdf,.doc,.docx" required>
 
                 <small>Accepted formats: PDF, DOC and DOCX.</small>
 
@@ -178,4 +153,5 @@
     <script src="js/apply.js"></script>
 
 </body>
+
 </html>

@@ -8,13 +8,14 @@
   --primary-hover: #2b256f;
   --light-indigo: #f3f1fa;
   --soft-lavender: #ddd9f0;
-
   --text-color: #25243a;
   --secondary-text: #716f7d;
-
   --background-color: #faf8f5;
   --surface-color: #fffefc;
   --border-color: #eae6e1;
+  /* Additional variables for dark mode preparation */
+  --navbar-color: #f3f0fa;
+  --hero-overlay: rgba(243, 241, 250, 0.5);
 }
 
 * {
@@ -60,7 +61,7 @@ p {
   align-items: center; /* Aligns the children vertically in the center. */
   padding: 20px 40px;
   min-height: 80px;
-  background-color: #f3f0fa;
+  background-color: var(--navbar-color);
   border-bottom: none;
   position: fixed;
   top: 0;
@@ -120,6 +121,26 @@ p {
   color: var(--primary-color);
 }
 
+/* Dark Mode Toggle Button */
+.theme-toggle {
+  background: none;
+  border: 1px solid var(--primary-color);
+  border-radius: 50px;
+  padding: 8px 14px;
+  color: var(--text-color);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.theme-toggle:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
 .hero {
   min-height: calc(100vh - 80px);
   display: flex;
@@ -152,6 +173,7 @@ p {
   border-top: 1px solid var(--border-color);
   text-align: center;
 }
+
 .explore-button {
   display: inline-block;
   width: fit-content;
@@ -180,9 +202,10 @@ html {
 #opportunities {
   scroll-margin-top: 90px;
 }
+
 .footer p {
   font-size: 14px;
-  color: #2a2494;
+  color: var(--primary-color);
 }
 
 main.container {
@@ -202,7 +225,7 @@ main.container {
 
 .search-section h2 {
   margin-bottom: 20px;
-  color: #2a2494;
+  color: var(--primary-color);
   font-size: 24px;
 }
 
@@ -223,7 +246,7 @@ main.container {
 .filter-group label {
   font-size: 14px;
   font-weight: 600;
-  color: #1f2937;
+  color: var(--text-color);
 }
 
 .filter-group select {
@@ -239,7 +262,7 @@ main.container {
 }
 
 .filter-group select:focus {
-  border-color: #2a2494;
+  border-color: var(--primary-color);
   outline: none;
   box-shadow: 0 0 0 3px rgba(42, 36, 148, 0.12);
 }
@@ -326,12 +349,14 @@ main.container {
   object-fit: cover;
   display: block;
 }
+
 .offer-card {
   overflow: hidden;
   padding: 0;
   display: flex;
   flex-direction: column;
 }
+
 /* Offer title */
 .offer-title {
   text-align: center;
@@ -392,7 +417,6 @@ main.container {
 }
 
 /* Publication date */
-/* Publication date */
 .offer-date {
   display: inline-flex;
   align-items: center;
@@ -400,7 +424,7 @@ main.container {
   width: fit-content;
   margin: auto 20px 18px;
   padding: 7px 12px;
-  background-color: #f5f4f8;
+  background-color: var(--light-indigo);
   border: 1px solid var(--border-color);
   border-radius: 8px;
   font-size: 12px;
@@ -457,7 +481,7 @@ main.container {
 .offer-date {
   margin: 0;
   padding: 7px 10px;
-  background-color: #f5f4f8;
+  background-color: var(--light-indigo);
   border: 1px solid var(--border-color);
   border-radius: 8px;
   font-size: 12px;
@@ -523,7 +547,10 @@ main.container {
     margin: 0;
     padding: 55px 0 0;
   }
-
+  .theme-toggle {
+    padding: 6px 8px;
+    font-size: 11px;
+  }
   /* Hero Section */
   .hero {
     width: 100%;
@@ -542,7 +569,7 @@ main.container {
   .hero p {
     max-width: 280px;
     font-size: 15px;
-    color: #25243a;
+    color: var(--text-color);
   }
 
   .explore-button {
@@ -580,9 +607,10 @@ main.container {
   .offer-card {
     width: 100%;
   }
+
   .hero h1,
   .hero p {
-    background-color: rgba(243, 241, 250, 0.5);
+    background-color: var(--hero-overlay);
     padding: 8px 12px;
     border-radius: 8px;
     width: fit-content;
@@ -591,370 +619,351 @@ main.container {
 
 /* -----------------------------This is where yahia should add his CSS -----------------------------------------------*/
 
-
 /* =========================================
    8. FAVORITES PAGE - PERSON B
 ========================================= */
 
 .favorites-page,
 .apply-page {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 120px 30px 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 120px 30px 60px;
 }
 
 .page-heading {
-    margin-bottom: 35px;
+  margin-bottom: 35px;
 }
 
 .page-heading h1 {
-    margin-bottom: 12px;
+  margin-bottom: 12px;
 }
 
 .page-heading p {
-    max-width: 650px;
+  max-width: 650px;
 }
-
 
 /* Favorites cards container */
 
 .favorites-list {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    align-items: stretch;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  align-items: stretch;
 }
-
 
 /* Individual favorite card */
 
 .favorite-card {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 
-    padding: 25px;
+  padding: 25px;
 
-    background-color: var(--surface-color);
+  background-color: var(--surface-color);
 
-    border: 1px solid var(--border-color);
+  border: 1px solid var(--border-color);
 
-    border-radius: 16px;
+  border-radius: 16px;
 
-    box-shadow: 0 4px 15px rgba(55, 48, 143, 0.07);
+  box-shadow: 0 4px 15px rgba(55, 48, 143, 0.07);
 
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .favorite-card:hover {
-    transform: translateY(-4px);
+  transform: translateY(-4px);
 
-    box-shadow: 0 8px 20px rgba(55, 48, 143, 0.14);
+  box-shadow: 0 8px 20px rgba(55, 48, 143, 0.14);
 }
 
 .favorite-card h2 {
-    color: var(--primary-color);
-    font-size: 21px;
+  color: var(--primary-color);
+  font-size: 21px;
 }
 
 .favorite-card p {
-    font-size: 14px;
-    color: var(--secondary-text);
+  font-size: 14px;
+  color: var(--secondary-text);
 }
 
 .favorite-description {
-    line-height: 1.7;
-    margin-top: 5px;
-    margin-bottom: 10px;
+  line-height: 1.7;
+  margin-top: 5px;
+  margin-bottom: 10px;
 }
-
 
 /* Remove favorite button */
 
 .remove-favorite-btn {
-    padding: 11px 15px;
+  padding: 11px 15px;
 
-    border: 1px solid #ef4444;
+  border: 1px solid #ef4444;
 
-    border-radius: 9px;
+  border-radius: 9px;
 
-    background-color: white;
+  background-color: var(--surface-color);
 
-    color: #ef4444;
+  color: #ef4444;
 
-    font-size: 14px;
+  font-size: 14px;
 
-    font-weight: 600;
+  font-weight: 600;
 
-    cursor: pointer;
+  cursor: pointer;
 
-    transition: 0.2s ease;
+  transition: 0.2s ease;
 }
 
 .remove-favorite-btn:hover {
-    background-color: #ef4444;
-    color: white;
+  background-color: #ef4444;
+  color: white;
 }
-
 
 /* Empty favorites message */
 
 .empty-favorites {
-    grid-column: 1 / -1;
+  grid-column: 1 / -1;
 
-    padding: 55px 20px;
+  padding: 55px 20px;
 
-    text-align: center;
+  text-align: center;
 
-    background-color: var(--surface-color);
+  background-color: var(--surface-color);
 
-    border: 1px dashed var(--soft-lavender);
+  border: 1px dashed var(--soft-lavender);
 
-    border-radius: 16px;
+  border-radius: 16px;
 }
 
 .empty-favorites h2 {
-    color: var(--primary-color);
-    margin-bottom: 12px;
+  color: var(--primary-color);
+  margin-bottom: 12px;
 }
 
 .empty-favorites p {
-    margin-bottom: 20px;
+  margin-bottom: 20px;
 }
 
 .browse-button {
-    display: inline-block;
+  display: inline-block;
 
-    padding: 12px 24px;
+  padding: 12px 24px;
 
-    background-color: var(--primary-color);
+  background-color: var(--primary-color);
 
-    color: white;
+  color: white;
 
-    text-decoration: none;
+  text-decoration: none;
 
-    border-radius: 9px;
+  border-radius: 9px;
 
-    font-weight: 600;
+  font-weight: 600;
 }
 
 .browse-button:hover {
-    background-color: var(--primary-hover);
+  background-color: var(--primary-hover);
 }
-
 
 /* =========================================
    9. APPLICATION FORM - PERSON B
 ========================================= */
 
 .selected-offer {
-    padding: 18px 20px;
+  padding: 18px 20px;
 
-    margin-bottom: 25px;
+  margin-bottom: 25px;
 
-    background-color: var(--light-indigo);
+  background-color: var(--light-indigo);
 
-    border-left: 4px solid var(--primary-color);
+  border-left: 4px solid var(--primary-color);
 
-    border-radius: 9px;
+  border-radius: 9px;
 
-    color: var(--primary-color);
+  color: var(--primary-color);
 
-    font-weight: 600;
+  font-weight: 600;
 }
-
 
 .application-form {
-    max-width: 750px;
+  max-width: 750px;
 
-    margin: 0 auto;
+  margin: 0 auto;
 
-    padding: 35px;
+  padding: 35px;
 
-    background-color: var(--surface-color);
+  background-color: var(--surface-color);
 
-    border: 1px solid var(--border-color);
+  border: 1px solid var(--border-color);
 
-    border-radius: 16px;
+  border-radius: 16px;
 
-    box-shadow: 0 4px 18px rgba(55, 48, 143, 0.08);
+  box-shadow: 0 4px 18px rgba(55, 48, 143, 0.08);
 }
-
 
 .form-group {
-    display: flex;
+  display: flex;
 
-    flex-direction: column;
+  flex-direction: column;
 
-    gap: 8px;
+  gap: 8px;
 
-    margin-bottom: 22px;
+  margin-bottom: 22px;
 }
-
 
 .form-group label {
-    font-weight: 600;
+  font-weight: 600;
 
-    font-size: 14px;
+  font-size: 14px;
 
-    color: var(--text-color);
+  color: var(--text-color);
 }
-
 
 .form-group input,
 .form-group textarea {
-    width: 100%;
+  width: 100%;
 
-    padding: 13px 15px;
+  padding: 13px 15px;
 
-    border: 1px solid var(--border-color);
+  border: 1px solid var(--border-color);
 
-    border-radius: 9px;
+  border-radius: 9px;
 
-    background-color: white;
+  background-color: var(--surface-color);
 
-    color: var(--text-color);
+  color: var(--text-color);
 
-    font-family: inherit;
+  font-family: inherit;
 
-    font-size: 14px;
+  font-size: 14px;
 
-    outline: none;
+  outline: none;
 
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
 }
-
 
 .form-group input:focus,
 .form-group textarea:focus {
-    border-color: var(--primary-color);
+  border-color: var(--primary-color);
 
-    box-shadow: 0 0 0 3px rgba(55, 48, 143, 0.12);
+  box-shadow: 0 0 0 3px rgba(55, 48, 143, 0.12);
 }
-
 
 .form-group textarea {
-    resize: vertical;
+  resize: vertical;
 
-    min-height: 120px;
+  min-height: 120px;
 }
-
 
 .form-group small {
-    font-size: 12px;
+  font-size: 12px;
 
-    color: var(--secondary-text);
+  color: var(--secondary-text);
 }
-
 
 /* Submit button */
 
 .submit-application-btn {
-    width: 100%;
+  width: 100%;
 
-    padding: 14px;
+  padding: 14px;
 
-    border: none;
+  border: none;
 
-    border-radius: 10px;
+  border-radius: 10px;
 
-    background-color: var(--primary-color);
+  background-color: var(--primary-color);
 
-    color: white;
+  color: white;
 
-    font-size: 15px;
+  font-size: 15px;
 
-    font-weight: 600;
+  font-weight: 600;
 
-    cursor: pointer;
+  cursor: pointer;
 
-    transition: background-color 0.2s ease, transform 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
 }
-
 
 .submit-application-btn:hover {
-    background-color: var(--primary-hover);
+  background-color: var(--primary-hover);
 
-    transform: translateY(-2px);
+  transform: translateY(-2px);
 }
-
 
 /* Form messages */
 
 .form-message {
-    margin-bottom: 18px;
+  margin-bottom: 18px;
 
-    padding: 12px;
+  padding: 12px;
 
-    border-radius: 8px;
+  border-radius: 8px;
 
-    font-size: 14px;
+  font-size: 14px;
 }
-
 
 .form-message:empty {
-    display: none;
+  display: none;
 }
-
 
 .form-message.error {
-    background-color: #fef2f2;
+  background-color: #fef2f2;
 
-    color: #b91c1c;
+  color: #b91c1c;
 
-    border: 1px solid #fecaca;
+  border: 1px solid #fecaca;
 }
-
 
 .form-message.success {
-    background-color: #ecfdf5;
+  background-color: #ecfdf5;
 
-    color: #047857;
+  color: #047857;
 
-    border: 1px solid #a7f3d0;
+  border: 1px solid #a7f3d0;
 }
-
 
 /* =========================================
    11. RESPONSIVE DESIGN - PERSON B
 ========================================= */
 
 @media (max-width: 900px) {
-
-    .favorites-list {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
+  .favorites-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
-
 @media (max-width: 600px) {
+  main.container.favorites-page,
+  main.container.apply-page {
+    width: 100%;
 
-    main.container.favorites-page,
-    main.container.apply-page {
-        width: 100%;
+    max-width: 100%;
 
-        max-width: 100%;
+    padding: 85px 16px 40px;
+  }
 
-        padding: 85px 16px 40px;
-    }
+  .favorites-list {
+    grid-template-columns: 1fr;
 
-    .favorites-list {
-        grid-template-columns: 1fr;
+    gap: 18px;
+  }
 
-        gap: 18px;
-    }
+  .favorite-card {
+    padding: 20px;
+  }
 
-    .favorite-card {
-        padding: 20px;
-    }
+  .application-form {
+    padding: 22px 17px;
+  }
 
-    .application-form {
-        padding: 22px 17px;
-    }
-
-    .page-heading h1 {
-        font-size: 27px;
-    }
-
+  .page-heading h1 {
+    font-size: 27px;
+  }
 }
