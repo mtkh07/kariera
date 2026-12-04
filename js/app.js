@@ -8,6 +8,8 @@ const domainFilter = document.getElementById("domain-filter");
 const locationFilter = document.getElementById("location-filter");
 const contractFilter = document.getElementById("contract-filter");
 const searchButton = document.getElementById("search-button");
+const opportunitiesCount = document.getElementById("opportunities-count");
+const companiesCount = document.getElementById("companies-count");
 
 // 2. Create a container for the offer cards
 // This keeps the "Latest Opportunities" heading.
@@ -135,6 +137,20 @@ function filterOffers() {
       (selectedContract === "" || offer.contractType === selectedContract)
     );
   });
+  // Count the offers that match the selected filters
+  opportunitiesCount.textContent = filteredOffers.length;
+
+  // Get the company names without duplicates
+  const uniqueCompanies = new Set(
+    // .map Loops through every item in 'filteredOffers' to create a new array
+    filteredOffers.map(function (offer) {
+      // the new array contains only the 'company' name
+      return offer.company;
+    }),
+  );
+
+  // Display the number of different companies
+  companiesCount.textContent = uniqueCompanies.size;
 
   offersList.innerHTML = ""; //vidage du tableau
 
@@ -147,8 +163,8 @@ function filterOffers() {
 
 searchButton.addEventListener("click", filterOffers);
 
-// Display All offers , so they are all visibles even before (and only without) applying a filter
-offers.forEach(add);
+// Display all offers and update the statistics on page load
+filterOffers();
 
 // Scroll to the top when the page loads or refreshes
 window.addEventListener("load", function () {
