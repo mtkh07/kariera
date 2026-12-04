@@ -516,8 +516,8 @@ main.container {
   .navbar {
     padding: 8px 12px;
     min-height: 55px;
-    flex-direction: row;
-    justify-content: space-between;
+    flex-direction: column;
+    justify-content: center;
     gap: 8px;
   }
 
@@ -528,7 +528,10 @@ main.container {
   .nav-links {
     display: flex;
     align-items: center;
-    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
   }
 
   .nav-links a {
@@ -540,13 +543,6 @@ main.container {
     padding: 7px 10px;
   }
 
-  /* Main Content */
-  main.container {
-    width: 100%;
-    max-width: 100%;
-    margin: 0;
-    padding: 55px 0 0;
-  }
   .theme-toggle {
     padding: 6px 8px;
     font-size: 11px;
