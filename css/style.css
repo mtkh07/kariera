@@ -613,6 +613,80 @@ main.container {
   }
 }
 
+/* =========================================
+   DARK MODE
+========================================= */
+
+body.dark-mode {
+  background-color: #171624;
+  color: white;
+}
+
+/* Navigation */
+body.dark-mode .navbar {
+  background-color: #222133;
+}
+
+body.dark-mode .nav-links a {
+  color: white;
+}
+
+/* Main sections */
+body.dark-mode .search-section {
+  background-color: #292744;
+}
+
+body.dark-mode .offer-card,
+body.dark-mode .favorite-card,
+body.dark-mode .application-form {
+  background-color: #222133;
+  border-color: #39364b;
+}
+
+/* Text */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode p,
+body.dark-mode label {
+  color: white;
+}
+
+/* Inputs */
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+  background-color: #292744;
+  color: white;
+  border-color: #55516b;
+}
+
+/* Footer */
+body.dark-mode .footer {
+  background-color: #222133;
+}
+
+body.dark-mode .footer p {
+  color: white;
+}
+
+/* Show the normal logo */
+.light-logo {
+  display: block;
+}
+
+.dark-logo {
+  display: none;
+}
+
+/* Switch logos in dark mode */
+body.dark-mode .light-logo {
+  display: none;
+}
+
+body.dark-mode .dark-logo {
+  display: block;
+}
+
 /* -----------------------------This is where yahia should add his CSS -----------------------------------------------*/
 
 /* =========================================
