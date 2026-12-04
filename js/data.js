@@ -4,7 +4,7 @@ const offers = [
   {
     id: 1,
     title: "Frontend Developer Intern",
-    company: "Tech Solutions",
+    company: "Noria Digital",
     domain: "IT & Development",
     city: "Casablanca",
     contractType: "PFE Internship",
@@ -15,7 +15,7 @@ const offers = [
   {
     id: 2,
     title: "Digital Marketing Assistant",
-    company: "Creative Agency",
+    company: "Comet Communication",
     domain: "Marketing & Communication",
     city: "Rabat",
     contractType: "Initiation Internship",
@@ -27,7 +27,7 @@ const offers = [
   {
     id: 3,
     title: "Junior Accountant",
-    company: "Atlas Finance",
+    company: "Casa Finance Partners",
     domain: "Finance & Accounting",
     city: "Casablanca",
     contractType: "CDI",
@@ -39,7 +39,7 @@ const offers = [
   {
     id: 4,
     title: "Graphic Designer Intern",
-    company: "Pixel Studio",
+    company: "Urbania Design",
     domain: "Design & Creative",
     city: "Marrakech",
     contractType: "PFA Internship",
@@ -51,7 +51,7 @@ const offers = [
   {
     id: 5,
     title: "Industrial Engineer",
-    company: "Morocco Industries",
+    company: "Maghreb Industrial Systems",
     domain: "Engineering & Industry",
     city: "Tangier",
     contractType: "CDD",
@@ -63,7 +63,7 @@ const offers = [
   {
     id: 6,
     title: "Medical Assistant",
-    company: "Care Center",
+    company: "Mediora Santé",
     domain: "Healthcare",
     city: "Agadir",
     contractType: "CDI",
@@ -75,7 +75,7 @@ const offers = [
   {
     id: 7,
     title: "Sales Representative",
-    company: "Business Plus",
+    company: "Safir Commerce",
     domain: "Sales & Commerce",
     city: "Casablanca",
     contractType: "CDD",
@@ -86,7 +86,7 @@ const offers = [
   {
     id: 8,
     title: "HR Assistant Intern",
-    company: "People First",
+    company: "Mosaïque RH",
     domain: "Human Resources",
     city: "Rabat",
     contractType: "PFE Internship",
@@ -98,7 +98,7 @@ const offers = [
   {
     id: 9,
     title: "JavaScript Developer",
-    company: "WebCraft",
+    company: "Noria Digital",
     domain: "IT & Development",
     city: "Marrakech",
     contractType: "Freelance",
@@ -109,7 +109,7 @@ const offers = [
   {
     id: 10,
     title: "Communication Intern",
-    company: "Media Connect",
+    company: "Comet Communication",
     domain: "Marketing & Communication",
     city: "Tangier",
     contractType: "PFA Internship",
@@ -121,7 +121,7 @@ const offers = [
   {
     id: 11,
     title: "Financial Analyst Intern",
-    company: "Capital Group",
+    company: "Casa Finance Partners",
     domain: "Finance & Accounting",
     city: "Agadir",
     contractType: "PFE Internship",
@@ -133,7 +133,7 @@ const offers = [
   {
     id: 12,
     title: "UI Designer",
-    company: "Digital Vision",
+    company: "Urbania Design",
     domain: "Design & Creative",
     city: "Casablanca",
     contractType: "CDI",
@@ -145,7 +145,7 @@ const offers = [
   {
     id: 13,
     title: "Mechanical Engineering Intern",
-    company: "AutoTech",
+    company: "Maghreb Industrial Systems",
     domain: "Engineering & Industry",
     city: "Tangier",
     contractType: "Initiation Internship",
@@ -157,7 +157,7 @@ const offers = [
   {
     id: 14,
     title: "Healthcare Administration Intern",
-    company: "HealthCare Morocco",
+    company: "Mediora Santé",
     domain: "Healthcare",
     city: "Rabat",
     contractType: "PFA Internship",
@@ -168,7 +168,7 @@ const offers = [
   {
     id: 15,
     title: "E-commerce Sales Specialist",
-    company: "Shop Online",
+    company: "Safir Commerce",
     domain: "Sales & Commerce",
     city: "Marrakech",
     contractType: "Freelance",
@@ -180,7 +180,7 @@ const offers = [
   {
     id: 16,
     title: "Full Stack Developer Intern",
-    company: "Code Masters",
+    company: "Noria Digital",
     domain: "IT & Development",
     city: "Rabat",
     contractType: "PFE Internship",
@@ -191,7 +191,7 @@ const offers = [
   {
     id: 17,
     title: "Python Developer",
-    company: "Smart Tech",
+    company: "Noria Digital",
     domain: "IT & Development",
     city: "Casablanca",
     contractType: "CDI",
@@ -202,7 +202,7 @@ const offers = [
   {
     id: 18,
     title: "Social Media Manager",
-    company: "Digital Wave",
+    company: "Comet Communication",
     domain: "Marketing & Communication",
     city: "Marrakech",
     contractType: "CDD",
@@ -213,7 +213,7 @@ const offers = [
   {
     id: 19,
     title: "Marketing Intern",
-    company: "Next Generation",
+    company: "Lumen Marketing",
     domain: "Marketing & Communication",
     city: "Agadir",
     contractType: "Initiation Internship",
@@ -224,7 +224,7 @@ const offers = [
   {
     id: 20,
     title: "Accounting Assistant",
-    company: "Global Finance",
+    company: "Casa Finance Partners",
     domain: "Finance & Accounting",
     city: "Rabat",
     contractType: "CDD",
@@ -235,7 +235,7 @@ const offers = [
   {
     id: 21,
     title: "Financial Controller",
-    company: "Medi Finance",
+    company: "Horizon Audit & Conseil",
     domain: "Finance & Accounting",
     city: "Casablanca",
     contractType: "CDI",
@@ -246,7 +246,7 @@ const offers = [
   {
     id: 22,
     title: "UX/UI Designer Intern",
-    company: "Creative Minds",
+    company: "Urbania Design",
     domain: "Design & Creative",
     city: "Rabat",
     contractType: "PFE Internship",
@@ -257,7 +257,7 @@ const offers = [
   {
     id: 23,
     title: "Video Editor",
-    company: "Vision Media",
+    company: "Studio Kanso",
     domain: "Design & Creative",
     city: "Tangier",
     contractType: "Freelance",
@@ -268,7 +268,7 @@ const offers = [
   {
     id: 24,
     title: "Civil Engineer Intern",
-    company: "Build Morocco",
+    company: "Maghreb Industrial Systems",
     domain: "Engineering & Industry",
     city: "Casablanca",
     contractType: "PFA Internship",
@@ -279,7 +279,7 @@ const offers = [
   {
     id: 25,
     title: "Production Technician",
-    company: "Industrial Pro",
+    company: "Novaxis Industries",
     domain: "Engineering & Industry",
     city: "Agadir",
     contractType: "CDI",
@@ -290,7 +290,7 @@ const offers = [
   {
     id: 26,
     title: "Nursing Assistant Intern",
-    company: "Medicare Center",
+    company: "Clinique Al Wifaq",
     domain: "Healthcare",
     city: "Marrakech",
     contractType: "Initiation Internship",
@@ -301,7 +301,7 @@ const offers = [
   {
     id: 27,
     title: "Medical Receptionist",
-    company: "Health Plus",
+    company: "Clinique Al Wifaq",
     domain: "Healthcare",
     city: "Casablanca",
     contractType: "CDD",
@@ -312,7 +312,7 @@ const offers = [
   {
     id: 28,
     title: "Business Development Intern",
-    company: "Growth Partners",
+    company: "Novalink Distribution",
     domain: "Sales & Commerce",
     city: "Rabat",
     contractType: "PFE Internship",
@@ -323,7 +323,7 @@ const offers = [
   {
     id: 29,
     title: "Customer Service Representative",
-    company: "Client First",
+    company: "Novalink Distribution",
     domain: "Sales & Commerce",
     city: "Tangier",
     contractType: "CDI",
@@ -334,7 +334,7 @@ const offers = [
   {
     id: 30,
     title: "Recruitment Assistant",
-    company: "Talent Bridge",
+    company: "Mosaïque RH",
     domain: "Human Resources",
     city: "Casablanca",
     contractType: "CDD",
@@ -345,7 +345,7 @@ const offers = [
   {
     id: 31,
     title: "HR Intern",
-    company: "People Connect",
+    company: "Anfa Business Services",
     domain: "Human Resources",
     city: "Agadir",
     contractType: "Initiation Internship",
@@ -356,7 +356,7 @@ const offers = [
   {
     id: 32,
     title: "Web Developer",
-    company: "Digital Factory",
+    company: "KenzTech",
     domain: "IT & Development",
     city: "Tangier",
     contractType: "Freelance",
@@ -367,7 +367,7 @@ const offers = [
   {
     id: 33,
     title: "SEO Specialist",
-    company: "Online Boost",
+    company: "Lumen Marketing",
     domain: "Marketing & Communication",
     city: "Casablanca",
     contractType: "CDI",
@@ -378,7 +378,7 @@ const offers = [
   {
     id: 34,
     title: "Financial Assistant Intern",
-    company: "North Finance",
+    company: "Horizon Audit & Conseil",
     domain: "Finance & Accounting",
     city: "Tangier",
     contractType: "PFA Internship",
@@ -389,7 +389,7 @@ const offers = [
   {
     id: 35,
     title: "Brand Designer",
-    company: "Art Studio",
+    company: "Studio Kanso",
     domain: "Design & Creative",
     city: "Agadir",
     contractType: "CDD",
@@ -400,7 +400,7 @@ const offers = [
   {
     id: 36,
     title: "Electrical Engineer",
-    company: "Power Systems",
+    company: "Novaxis Industries",
     domain: "Engineering & Industry",
     city: "Rabat",
     contractType: "CDI",
@@ -411,7 +411,7 @@ const offers = [
   {
     id: 37,
     title: "Pharmacy Assistant",
-    company: "Pharma Care",
+    company: "Asteria Analytics",
     domain: "Healthcare",
     city: "Tangier",
     contractType: "CDD",
@@ -422,7 +422,7 @@ const offers = [
   {
     id: 38,
     title: "Sales Intern",
-    company: "Market Leaders",
+    company: "CloudBridge Maroc",
     domain: "Sales & Commerce",
     city: "Agadir",
     contractType: "PFA Internship",
@@ -433,7 +433,7 @@ const offers = [
   {
     id: 39,
     title: "HR Manager Assistant",
-    company: "Business Group",
+    company: "Anfa Business Services",
     domain: "Human Resources",
     city: "Marrakech",
     contractType: "CDI",
@@ -444,7 +444,7 @@ const offers = [
   {
     id: 40,
     title: "Java Developer Intern",
-    company: "Software House",
+    company: "KenzTech",
     domain: "IT & Development",
     city: "Agadir",
     contractType: "PFA Internship",
@@ -455,7 +455,7 @@ const offers = [
   {
     id: 41,
     title: "Content Creator",
-    company: "Media House",
+    company: "Saffron Communications",
     domain: "Marketing & Communication",
     city: "Tangier",
     contractType: "Freelance",
@@ -466,7 +466,7 @@ const offers = [
   {
     id: 42,
     title: "Graphic Design Assistant",
-    company: "Pixel Creators",
+    company: "Studio Kanso",
     domain: "Design & Creative",
     city: "Casablanca",
     contractType: "Initiation Internship",
@@ -477,7 +477,7 @@ const offers = [
   {
     id: 43,
     title: "Quality Control Engineer",
-    company: "Morocco Manufacturing",
+    company: "Novaxis Industries",
     domain: "Engineering & Industry",
     city: "Marrakech",
     contractType: "CDD",
@@ -488,7 +488,7 @@ const offers = [
   {
     id: 44,
     title: "Healthcare Data Assistant",
-    company: "Medical Solutions",
+    company: "SecureNet Consulting",
     domain: "Healthcare",
     city: "Rabat",
     contractType: "Freelance",
@@ -499,7 +499,7 @@ const offers = [
   {
     id: 45,
     title: "Talent Acquisition Intern",
-    company: "Future Careers",
+    company: "Atlas Mobile Labs",
     domain: "Human Resources",
     city: "Tangier",
     contractType: "PFE Internship",
@@ -507,12 +507,11 @@ const offers = [
       "Support recruitment campaigns and help identify suitable candidates.",
     date: "2026-10-07",
   },
-,
 
   {
     id: 46,
     title: "Backend Developer",
-    company: "Northstar Digital",
+    company: "KenzTech",
     domain: "IT & Development",
     city: "Casablanca",
     contractType: "CDI",
@@ -523,7 +522,7 @@ const offers = [
   {
     id: 47,
     title: "Data Analyst Intern",
-    company: "Insight Analytics",
+    company: "Argan Data Systems",
     domain: "IT & Development",
     city: "Casablanca",
     contractType: "PFE Internship",
@@ -534,7 +533,7 @@ const offers = [
   {
     id: 48,
     title: "Cloud Support Engineer",
-    company: "CloudBridge Maroc",
+    company: "Argan Data Systems",
     domain: "IT & Development",
     city: "Casablanca",
     contractType: "CDD",
@@ -545,7 +544,7 @@ const offers = [
   {
     id: 49,
     title: "Cybersecurity Intern",
-    company: "SecureNet Consulting",
+    company: "Argan Data Systems",
     domain: "IT & Development",
     city: "Casablanca",
     contractType: "PFA Internship",
@@ -556,7 +555,7 @@ const offers = [
   {
     id: 50,
     title: "Mobile Application Developer",
-    company: "Atlas Apps",
+    company: "KenzTech",
     domain: "IT & Development",
     city: "Casablanca",
     contractType: "CDI",
@@ -567,7 +566,7 @@ const offers = [
   {
     id: 51,
     title: "Software QA Tester",
-    company: "QualityCode",
+    company: "Atlas Cloud Services",
     domain: "IT & Development",
     city: "Casablanca",
     contractType: "CDD",
@@ -578,7 +577,7 @@ const offers = [
   {
     id: 52,
     title: "IT Help Desk Technician",
-    company: "Maghreb Business Services",
+    company: "Atlas Cloud Services",
     domain: "IT & Development",
     city: "Casablanca",
     contractType: "CDI",
@@ -589,7 +588,7 @@ const offers = [
   {
     id: 53,
     title: "E-commerce Coordinator",
-    company: "Urban Market",
+    company: "Qualisys Testing",
     domain: "Sales & Commerce",
     city: "Casablanca",
     contractType: "CDI",
@@ -600,7 +599,7 @@ const offers = [
   {
     id: 54,
     title: "Digital Marketing Specialist",
-    company: "BrightReach Agency",
+    company: "Lumen Marketing",
     domain: "Marketing & Communication",
     city: "Casablanca",
     contractType: "CDI",
@@ -611,7 +610,7 @@ const offers = [
   {
     id: 55,
     title: "Junior Financial Auditor",
-    company: "Casablanca Audit Partners",
+    company: "Horizon Audit & Conseil",
     domain: "Finance & Accounting",
     city: "Casablanca",
     contractType: "CDI",
@@ -622,7 +621,7 @@ const offers = [
   {
     id: 56,
     title: "Procurement Assistant",
-    company: "LogiTrade Maroc",
+    company: "Maghreb IT Services",
     domain: "Sales & Commerce",
     city: "Casablanca",
     contractType: "CDD",
@@ -633,7 +632,7 @@ const offers = [
   {
     id: 57,
     title: "Graphic Design Intern",
-    company: "Studio Indigo",
+    company: "Urban Market",
     domain: "Design & Creative",
     city: "Casablanca",
     contractType: "PFE Internship",
@@ -644,7 +643,7 @@ const offers = [
   {
     id: 58,
     title: "Business Intelligence Intern",
-    company: "DataPulse",
+    company: "Argan Data Systems",
     domain: "IT & Development",
     city: "Casablanca",
     contractType: "PFE Internship",
@@ -655,7 +654,7 @@ const offers = [
   {
     id: 59,
     title: "Payroll Assistant",
-    company: "PeopleWorks Maroc",
+    company: "BrightReach Agency",
     domain: "Human Resources",
     city: "Casablanca",
     contractType: "CDD",
@@ -666,7 +665,7 @@ const offers = [
   {
     id: 60,
     title: "Industrial Maintenance Technician",
-    company: "Casa Manufacturing",
+    company: "Rimal Engineering",
     domain: "Engineering & Industry",
     city: "Casablanca",
     contractType: "CDI",
@@ -677,7 +676,7 @@ const offers = [
   {
     id: 61,
     title: "Sales Account Manager",
-    company: "B2B Connect",
+    company: "Casablanca Audit Partners",
     domain: "Sales & Commerce",
     city: "Casablanca",
     contractType: "CDI",
@@ -688,7 +687,7 @@ const offers = [
   {
     id: 62,
     title: "Junior Legal Assistant",
-    company: "LexPro Services",
+    company: "LogiTrade Maroc",
     domain: "Finance & Accounting",
     city: "Casablanca",
     contractType: "CDD",
@@ -699,7 +698,7 @@ const offers = [
   {
     id: 63,
     title: "UX/UI Designer",
-    company: "Interface Lab",
+    company: "Studio Indigo",
     domain: "Design & Creative",
     city: "Casablanca",
     contractType: "Freelance",
@@ -710,7 +709,7 @@ const offers = [
   {
     id: 64,
     title: "Recruitment Specialist",
-    company: "Talent Avenue",
+    company: "DataPulse",
     domain: "Human Resources",
     city: "Casablanca",
     contractType: "CDI",
@@ -721,7 +720,7 @@ const offers = [
   {
     id: 65,
     title: "Supply Chain Intern",
-    company: "Atlantic Distribution",
+    company: "PeopleWorks Maroc",
     domain: "Engineering & Industry",
     city: "Casablanca",
     contractType: "PFE Internship",
@@ -732,7 +731,7 @@ const offers = [
   {
     id: 66,
     title: "Administrative Assistant",
-    company: "Rabat Consulting Group",
+    company: "Casa Manufacturing",
     domain: "Human Resources",
     city: "Rabat",
     contractType: "CDD",
@@ -743,7 +742,7 @@ const offers = [
   {
     id: 67,
     title: "Public Relations Intern",
-    company: "Capital Communication",
+    company: "Saffron Communications",
     domain: "Marketing & Communication",
     city: "Rabat",
     contractType: "Initiation Internship",
@@ -754,7 +753,7 @@ const offers = [
   {
     id: 68,
     title: "Frontend Developer",
-    company: "Cedar Technologies",
+    company: "Atlas Cloud Services",
     domain: "IT & Development",
     city: "Rabat",
     contractType: "CDI",
@@ -765,7 +764,7 @@ const offers = [
   {
     id: 69,
     title: "Junior Accountant Intern",
-    company: "Rabat Finance Hub",
+    company: "B2B Connect",
     domain: "Finance & Accounting",
     city: "Rabat",
     contractType: "PFE Internship",
@@ -776,7 +775,7 @@ const offers = [
   {
     id: 70,
     title: "Civil Works Site Supervisor",
-    company: "Rabat Construction",
+    company: "LexPro Services",
     domain: "Engineering & Industry",
     city: "Rabat",
     contractType: "CDD",
@@ -787,7 +786,7 @@ const offers = [
   {
     id: 71,
     title: "Customer Relations Officer",
-    company: "ServiceLine Maroc",
+    company: "Interface Lab",
     domain: "Sales & Commerce",
     city: "Rabat",
     contractType: "CDI",
@@ -798,7 +797,7 @@ const offers = [
   {
     id: 72,
     title: "HR Development Intern",
-    company: "PeoplePath",
+    company: "Talent Avenue",
     domain: "Human Resources",
     city: "Rabat",
     contractType: "PFA Internship",
@@ -809,7 +808,7 @@ const offers = [
   {
     id: 73,
     title: "Technical Support Agent",
-    company: "Digital Support Center",
+    company: "Atlas Cloud Services",
     domain: "IT & Development",
     city: "Rabat",
     contractType: "CDI",
@@ -820,7 +819,7 @@ const offers = [
   {
     id: 74,
     title: "Industrial Automation Engineer",
-    company: "Tanger Automotive Systems",
+    company: "Rimal Engineering",
     domain: "Engineering & Industry",
     city: "Tangier",
     contractType: "CDI",
@@ -831,7 +830,7 @@ const offers = [
   {
     id: 75,
     title: "Logistics Coordinator",
-    company: "Strait Logistics",
+    company: "Atlantic Distribution",
     domain: "Engineering & Industry",
     city: "Tangier",
     contractType: "CDD",
@@ -842,7 +841,7 @@ const offers = [
   {
     id: 76,
     title: "Export Sales Assistant",
-    company: "NorthGate Trading",
+    company: "Rabat Consulting",
     domain: "Sales & Commerce",
     city: "Tangier",
     contractType: "CDD",
@@ -853,7 +852,7 @@ const offers = [
   {
     id: 77,
     title: "Quality Assurance Intern",
-    company: "Tangier Components",
+    company: "Rimal Engineering",
     domain: "Engineering & Industry",
     city: "Tangier",
     contractType: "PFE Internship",
@@ -864,7 +863,7 @@ const offers = [
   {
     id: 78,
     title: "Warehouse Operations Supervisor",
-    company: "MedPort Distribution",
+    company: "Rabat Construction",
     domain: "Sales & Commerce",
     city: "Tangier",
     contractType: "CDI",
@@ -875,7 +874,7 @@ const offers = [
   {
     id: 79,
     title: "Full Stack Developer",
-    company: "BluePort Software",
+    company: "ServiceLine Maroc",
     domain: "IT & Development",
     city: "Tangier",
     contractType: "CDI",
@@ -886,7 +885,7 @@ const offers = [
   {
     id: 80,
     title: "Maintenance Planning Intern",
-    company: "Tangier Industrial Group",
+    company: "Rimal Engineering",
     domain: "Engineering & Industry",
     city: "Tangier",
     contractType: "PFA Internship",
@@ -897,7 +896,7 @@ const offers = [
   {
     id: 81,
     title: "Hotel Revenue Assistant",
-    company: "Marrakech Hospitality Group",
+    company: "PeoplePath",
     domain: "Finance & Accounting",
     city: "Marrakech",
     contractType: "CDD",
@@ -908,7 +907,7 @@ const offers = [
   {
     id: 82,
     title: "Tourism Marketing Coordinator",
-    company: "Red City Experiences",
+    company: "Tanger Automotive",
     domain: "Marketing & Communication",
     city: "Marrakech",
     contractType: "CDI",
@@ -919,7 +918,7 @@ const offers = [
   {
     id: 83,
     title: "Interior Design Assistant",
-    company: "Medina Design Studio",
+    company: "Strait Logistics",
     domain: "Design & Creative",
     city: "Marrakech",
     contractType: "Freelance",
@@ -930,7 +929,7 @@ const offers = [
   {
     id: 84,
     title: "Guest Relations Officer",
-    company: "Atlas Riad Collection",
+    company: "NorthGate Trading",
     domain: "Sales & Commerce",
     city: "Marrakech",
     contractType: "CDI",
@@ -941,7 +940,7 @@ const offers = [
   {
     id: 85,
     title: "Food Quality Technician",
-    company: "Souss Agro Industries",
+    company: "Tangier Components",
     domain: "Engineering & Industry",
     city: "Agadir",
     contractType: "CDI",
@@ -952,7 +951,7 @@ const offers = [
   {
     id: 86,
     title: "Agribusiness Sales Representative",
-    company: "Souss Market Link",
+    company: "MedPort Distribution",
     domain: "Sales & Commerce",
     city: "Agadir",
     contractType: "CDD",
@@ -963,7 +962,7 @@ const offers = [
   {
     id: 87,
     title: "Digital Content Creator",
-    company: "OceanView Media",
+    company: "BluePort Software",
     domain: "Marketing & Communication",
     city: "Agadir",
     contractType: "Freelance",
@@ -974,7 +973,7 @@ const offers = [
   {
     id: 88,
     title: "Hotel Front Office Intern",
-    company: "Agadir Bay Hotel",
+    company: "Marrakech Hospitality",
     domain: "Sales & Commerce",
     city: "Agadir",
     contractType: "Initiation Internship",
@@ -985,7 +984,7 @@ const offers = [
   {
     id: 89,
     title: "Aquaculture Operations Assistant",
-    company: "Atlantic Blue Farms",
+    company: "Red City Experiences",
     domain: "Engineering & Industry",
     city: "Agadir",
     contractType: "CDD",
@@ -996,7 +995,7 @@ const offers = [
   {
     id: 90,
     title: "Medical Receptionist",
-    company: "Souss Care Clinic",
+    company: "Medina Design",
     domain: "Healthcare",
     city: "Agadir",
     contractType: "CDI",
