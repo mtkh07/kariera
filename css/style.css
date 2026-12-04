@@ -669,24 +669,59 @@ body.dark-mode .footer p {
   color: white;
 }
 
-/* Show the normal logo */
-.light-logo {
+/* Show the normal logo in light mode */
+.logo .light-logo {
   display: block;
 }
 
-.dark-logo {
+.logo .dark-logo {
   display: none;
 }
 
 /* Switch logos in dark mode */
-body.dark-mode .light-logo {
+body.dark-mode .logo .light-logo {
   display: none;
 }
 
-body.dark-mode .dark-logo {
+body.dark-mode .logo .dark-logo {
   display: block;
 }
+/* Dark mode hero image */
+body.dark-mode .hero {
+  background-image: url("../Images/hero-dark.png");
+}
+/* Dark mode toggle button */
+body.dark-mode .theme-toggle {
+  color: white;
+  border-color: white;
+}
 
+body.dark-mode .theme-toggle:hover {
+  background-color: white;
+  color: #222133;
+}
+
+/* Job offer cards in dark mode */
+
+/* Description */
+body.dark-mode .offer-description {
+  background-color: #292744;
+  color: #ffffff;
+  border-left-color: #8b83e6;
+}
+
+/* Contract type badge */
+body.dark-mode .offer-badge {
+  background-color: #39364b;
+  color: #ddd9ff;
+}
+
+/* Publication date */
+body.dark-mode .offer-date {
+  background-color: #39364b;
+  color: #ddd9ff;
+  border-color: #55516b;
+}
 /* -----------------------------This is where yahia should add his CSS -----------------------------------------------*/
 
 /* =========================================
