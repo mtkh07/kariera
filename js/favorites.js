@@ -76,29 +76,46 @@ function toggleFavorite(offerId) {
 
 
 // 5. Display favorite offers
-function displayFavorites() {
 
-    const container = document.getElementById("favorites-container");
-
-    // Stop if this page doesn't contain the favorites container
-    if (!container) {
-        return;
+// Get the correct image according to the offer's domain
+function getFavoriteDomainImage(domain) {
+    if (domain === "IT & Development") {
+        return "Images/IT.jpg";
+    } else if (domain === "Marketing & Communication") {
+        return "Images/marketing.jpg";
+    } else if (domain === "Finance & Accounting") {
+        return "Images/finance.jpg";
+    } else if (domain === "Design & Creative") {
+        return "Images/Design.jpg";
+    } else if (domain === "Engineering & Industry") {
+        return "Images/engineering.jpg";
+    } else if (domain === "Healthcare") {
+        return "Images/healthcare.jpg";
+    } else if (domain === "Sales & Commerce") {
+        return "Images/sales.jpg";
+    } else if (domain === "Human Resources") {
+        return "Images/RH.jpg";
     }
 
-    // Clear the container
+    return "Images/IT.jpg";
+}
+
+
+// Display favorite offers using the same design as Home
+function displayFavorites() {
+    const container = document.getElementById("favorites-container");
+
+    if (!container) return;
+
     container.innerHTML = "";
 
-    // Find the offers saved by the candidate
     const favoriteOffers = offers.filter(function (offer) {
-        return favorites.includes(offer.id);
+        return favorites.includes(Number(offer.id));
     });
 
-
-    // Display a message if there are no favorites
+    // Show a message if the favorites list is empty
     if (favoriteOffers.length === 0) {
-
         const emptyMessage = document.createElement("div");
-
         emptyMessage.classList.add("empty-favorites");
 
         emptyMessage.innerHTML = `
@@ -110,99 +127,89 @@ function displayFavorites() {
         `;
 
         container.appendChild(emptyMessage);
-
         return;
     }
 
-
-    // Display each favorite offer
     favoriteOffers.forEach(function (offer) {
+        // Main card
+        const offerCard = document.createElement("div");
+        offerCard.classList.add("offer-card");
 
-        const card = document.createElement("div");
-
-        card.classList.add("favorite-card");
-
+        // Offer image
+        const offerImage = document.createElement("img");
+        offerImage.src = getFavoriteDomainImage(offer.domain);
+        offerImage.alt = offer.domain;
+        offerImage.classList.add("offer-image");
 
         // Offer title
-        const title = document.createElement("h2");
+        const offerTitle = document.createElement("h3");
+        offerTitle.classList.add("offer-title");
+        offerTitle.textContent = offer.title;
 
-        title.textContent = offer.title;
+        // Title and favorite heart
+        const titleContainer = document.createElement("div");
+        titleContainer.classList.add("offer-title-container");
 
+        const favoriteButton = document.createElement("button");
+        favoriteButton.type = "button";
+        favoriteButton.classList.add("favorite-button", "active");
+        favoriteButton.textContent = "♥";
+        favoriteButton.setAttribute("aria-label", "Remove from favorites");
 
-        // Company
-        const company = document.createElement("p");
-
-        company.textContent = "Company: " + offer.company;
-
-
-        // Domain
-        const domain = document.createElement("p");
-
-        domain.textContent = "Domain: " + offer.domain;
-
-
-        // Location
-        const city = document.createElement("p");
-
-        city.textContent = "Location: " + offer.city;
-
-
-        // Contract type
-        const contract = document.createElement("span");
-
-        contract.classList.add("offer-badge");
-
-        contract.textContent = offer.contractType;
-
-
-        // Description
-        const description = document.createElement("p");
-
-        description.textContent = offer.description;
-
-        description.classList.add("favorite-description");
-
-
-        // Remove button
-        const removeButton = document.createElement("button");
-
-        removeButton.textContent = "♥ Remove from Favorites";
-
-        removeButton.classList.add("remove-favorite-btn");
-
-        removeButton.addEventListener("click", function () {
-
+        favoriteButton.addEventListener("click", function () {
             removeFavorite(offer.id);
-
         });
 
+        titleContainer.appendChild(offerTitle);
+        titleContainer.appendChild(favoriteButton);
 
-        // Apply button
+        // Company
+        const offerCompany = document.createElement("p");
+        offerCompany.classList.add("offer-company");
+        offerCompany.textContent = offer.company;
+
+        // Domain and city
+        const offerLocation = document.createElement("p");
+        offerLocation.classList.add("offer-location");
+        offerLocation.textContent = offer.domain + " 📍 " + offer.city;
+
+        // Contract type
+        const offerType = document.createElement("p");
+        offerType.classList.add("offer-badge");
+        offerType.textContent = offer.contractType;
+
+        // Description
+        const offerDescription = document.createElement("p");
+        offerDescription.classList.add("offer-description");
+        offerDescription.textContent = offer.description;
+
+        // Bottom section
+        const bottomContainer = document.createElement("div");
+        bottomContainer.classList.add("offer-bottom");
+
+        const offerDate = document.createElement("p");
+        offerDate.classList.add("offer-date");
+        offerDate.textContent = "📅 " + offer.date;
+
         const applyButton = document.createElement("a");
-
+        applyButton.classList.add("apply-button");
         applyButton.textContent = "Apply Now";
-
         applyButton.href = "apply.html?id=" + offer.id;
 
-        applyButton.classList.add("apply-button");
+        bottomContainer.appendChild(offerDate);
+        bottomContainer.appendChild(applyButton);
 
+        // Add all elements to the card
+        offerCard.appendChild(offerImage);
+        offerCard.appendChild(titleContainer);
+        offerCard.appendChild(offerCompany);
+        offerCard.appendChild(offerLocation);
+        offerCard.appendChild(offerType);
+        offerCard.appendChild(offerDescription);
+        offerCard.appendChild(bottomContainer);
 
-        // Add elements to the card
-        card.appendChild(title);
-        card.appendChild(company);
-        card.appendChild(domain);
-        card.appendChild(city);
-        card.appendChild(contract);
-        card.appendChild(description);
-        card.appendChild(removeButton);
-        card.appendChild(applyButton);
-
-
-        // Add card to the favorites container
-        container.appendChild(card);
-
+        container.appendChild(offerCard);
     });
-
 }
 
 
@@ -224,3 +231,4 @@ function removeFavorite(offerId) {
 
 // 7. Display favorites when favorites.html loads
 displayFavorites();
+

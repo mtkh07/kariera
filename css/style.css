@@ -767,6 +767,7 @@ body.dark-mode .offer-date {
 }
 
 .page-heading {
+  margin-top: 35px;
   margin-bottom: 35px;
 }
 
@@ -780,12 +781,23 @@ body.dark-mode .offer-date {
 
 /* Favorites cards container */
 
+
+/* Favorites cards use the same layout as Home offers */
+
 .favorites-list {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-  align-items: stretch;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 30px;
+    align-items: stretch;
 }
+
+/* Keep the same spacing as the Home cards */
+.favorites-page .offer-card {
+    width: 100%;
+    min-width: 0;
+}
+
 
 /* Individual favorite card */
 
@@ -1069,10 +1081,19 @@ body.dark-mode .offer-date {
    11. RESPONSIVE DESIGN - PERSON B
 ========================================= */
 
+
 @media (max-width: 900px) {
-  .favorites-list {
-    grid-template-columns: repeat(2, 1fr);
-  }
+    .favorites-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .favorites-list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 15px;
+    }
 }
 
 @media (max-width: 600px) {
@@ -1084,6 +1105,7 @@ body.dark-mode .offer-date {
 
     padding: 85px 16px 40px;
   }
+
 
   .favorites-list {
     grid-template-columns: 1fr;
@@ -1103,3 +1125,32 @@ body.dark-mode .offer-date {
     font-size: 27px;
   }
 }
+
+
+/* =========================================
+   EMPTY FAVORITES - DARK MODE
+========================================= */
+
+body.dark-mode .empty-favorites {
+    background-color: #222133;
+    border-color: #55516b;
+}
+
+body.dark-mode .empty-favorites h2 {
+    color: #c7d2fe;
+}
+
+body.dark-mode .empty-favorites p {
+    color: #e5e7eb;
+}
+
+body.dark-mode .empty-favorites .browse-button {
+    background-color: #4f46e5;
+    color: #ffffff;
+}
+
+body.dark-mode .empty-favorites .browse-button:hover {
+    background-color: #4338ca;
+}
+
+
